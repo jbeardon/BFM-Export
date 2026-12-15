@@ -1,4 +1,4 @@
-# BFM-to-Bambuddy
+# BFM-Export
 
 A PowerShell script that exports your print library from **Bambu Farm Manager (BFM)** with its real file names and folder structure, ready to import into [Bambuddy](https://github.com/maziggy/bambuddy).
 Although migration to Bambuddy was the original purpose, the script could also be used to produce well structured backups of the BFM file repository.
